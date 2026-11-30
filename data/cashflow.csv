@@ -1,10 +1,7 @@
 date,event_type,symbol,amount_yen,direction,note
-2026-11-30,accumulation,daiwa_india,25000,out,月次積立 ダイワ・ダイナミック・インド株式ファンド（指定日28日）
 2026-11-30,accumulation,nissei_ai,500,out,積立 ニッセイAI関連株式ファンド(為替ヘッジなし)（成長）PayPay即時引き落とし想定
 2026-11-30,accumulation,slim_acwi,500,out,積立 eMAXIS Slim 全世界株式(オール・カントリー)（成長）PayPay即時引き落とし想定
 2026-11-30,accumulation,slim_dev,500,out,積立 eMAXIS Slim 先進国株式インデックス(除く日本)（つみたて）PayPay即時引き落とし想定
-2026-11-30,accumulation,slim_sp500,25000,out,月次積立 eMAXIS Slim 米国株式(S&P500)（指定日28日）
-2026-11-30,accumulation,slim_sp500,25000,out,月次積立 eMAXIS Slim 米国株式(S&P500)（指定日28日）
 2026-11-30,sell_sim,ihi,,info,仮に今日売却した場合の起点（IHI）
 2026-11-30,sell_sim,nissei_ai,,info,仮に今日売却した場合の起点（ニッセイAI関連株式ファンド(為替ヘッジなし)）
 2026-12-01,accumulation,nissei_ai,500,out,積立 ニッセイAI関連株式ファンド(為替ヘッジなし)（成長）PayPay即時引き落とし想定
@@ -101,3 +98,9 @@ date,event_type,symbol,amount_yen,direction,note
 2027-01-12,accumulation,nissei_ai,500,out,積立 ニッセイAI関連株式ファンド(為替ヘッジなし)（成長）PayPay即時引き落とし想定
 2027-01-12,accumulation,slim_acwi,500,out,積立 eMAXIS Slim 全世界株式(オール・カントリー)（成長）PayPay即時引き落とし想定
 2027-01-12,accumulation,slim_dev,500,out,積立 eMAXIS Slim 先進国株式インデックス(除く日本)（つみたて）PayPay即時引き落とし想定
+2027-01-13,accumulation,nissei_ai,500,out,積立 ニッセイAI関連株式ファンド(為替ヘッジなし)（成長）PayPay即時引き落とし想定
+2027-01-13,accumulation,slim_acwi,500,out,積立 eMAXIS Slim 全世界株式(オール・カントリー)（成長）PayPay即時引き落とし想定
+2027-01-13,accumulation,slim_dev,500,out,積立 eMAXIS Slim 先進国株式インデックス(除く日本)（つみたて）PayPay即時引き落とし想定
+2027-01-14,accumulation,nissei_ai,500,out,積立 ニッセイAI関連株式ファンド(為替ヘッジなし)（成長）PayPay即時引き落とし想定
+2027-01-14,accumulation,slim_acwi,500,out,積立 eMAXIS Slim 全世界株式(オール・カントリー)（成長）PayPay即時引き落とし想定
+2027-01-14,accumulation,slim_dev,500,out,積立 eMAXIS Slim 先進国株式インデックス(除く日本)（つみたて）PayPay即時引き落とし想定
