@@ -1,4 +1,13 @@
 published,source,title,link,category
+2026-12-01T18:00:00+09:00,JPXマーケットニュース,[東証]新規上場日の基準値段等：ＳＭＴ　ＥＴＦ円金利フィクスト・グリッド（１０年固定金利払い／ＯＴＣスワップ型）（コード684A）,https://www.jpx.co.jp/news/1030/20261201-04.html,markets_news
+2026-12-01T18:00:00+09:00,JPXマーケットニュース,[東証]新規上場日の基準値段等：半導体ブル2倍ETF（OTCスワップ型）（コード682A）,https://www.jpx.co.jp/news/1030/20261201-02.html,markets_news
+2026-12-01T18:00:00+09:00,JPXマーケットニュース,[東証]新規上場日の基準値段等：iシェアーズ　米国成長株式 キャピタル ＆ プレミアムインカム アクティブ ETF （コード675A）,https://www.jpx.co.jp/news/1030/20261201-01.html,markets_news
+2026-12-01T18:00:00+09:00,JPXマーケットニュース,[東証]新規上場日の基準値段等：iFreeETF FANG+レバレッジ（OTCスワップ型）（コード683A）,https://www.jpx.co.jp/news/1030/20261201-03.html,markets_news
+2026-12-01T16:00:00+09:00,JPXマーケットニュース,[東証]新規上場の承認（ETF）：iFreeETF 日本債券インデックス（DBI総合）（大和アセットマネジメント）,https://www.jpx.co.jp/news/1070/20261201.html,markets_news
+2026-12-01T16:00:00+09:00,JPXニュース,[JPX]警察機関との取引所市場における反社会的勢力排除対策連絡協議会の第21回総会の開催について,https://www.jpx.co.jp/corporate/news/news-releases/0020/20261201-01.html,jpx-news
+2026-12-01T16:00:00+09:00,JPXニュース,[JPX]JPXマンスリー・ヘッドライン（11月分）について,https://www.jpx.co.jp/corporate/news/news-releases/0060/20261201-02.html,jpx-news
+2026-12-01T16:00:00+09:00,JPXニュース,"[JPX,東証,OSE,TOCOM]2026年11月の売買状況について",https://www.jpx.co.jp/corporate/news/news-releases/0063/20261201-11.html,jpx-news
+2026-12-01T15:30:00+09:00,JPXニュース,[東証]「東証 アジア スタートアップ ハブ」オブザーバーへの外務省の参加について,https://www.jpx.co.jp/corporate/news/news-releases/1071/20261201-01.html,jpx-news
 2026-11-30T19:25:00+09:00,JPXマーケットニュース,[東証]監理銘柄（確認中）の指定：（株）壱番屋,https://www.jpx.co.jp/news/1023/20261130-13.html,markets_news
 2026-11-30T17:45:00+09:00,JPXマーケットニュース,"[OSE,JPX総研]JPX日経インデックス400及びJPX日経中小型株指数の構成銘柄の除外について",https://www.jpx.co.jp/news/6030/20261130-01.html,markets_news
 2026-11-30T17:10:00+09:00,JPXマーケットニュース,[東証]上場廃止等の決定：フューチャー（株）,https://www.jpx.co.jp/news/1023/20261130-11.html,markets_news
@@ -32,12 +41,3 @@ published,source,title,link,category
 2026-11-24T16:00:00+09:00,JPXニュース,[JPX総研]個人向けデータ配信サービスJ-Quants API　リモートMCPサーバ提供開始,https://www.jpx.co.jp/corporate/news/news-releases/6020/20261124-01.html,jpx-news
 2026-11-24T15:30:00+09:00,JPXマーケットニュース,[東証]改善報告書の公衆の縦覧：（株）ＢｌｕｅＭｅｍｅ,https://www.jpx.co.jp/news/1023/20261124-11.html,markets_news
 2026-11-24T13:00:00+09:00,JPXマーケットニュース,[東証]新規上場日の初値決定前の気配運用について：（株）TOKIUM,https://www.jpx.co.jp/news/1031/20261124_01.html,markets_news
-,株探,話題株ピックアップ【夕刊】（1）：ＭＡＲＵＷＡ、キオクシア、古河電,https://kabutan.jp/news/marketnews/?b=n202611300811,kabutan
-,株探,荒れ含みの年末相場に効く実利の選択、「12月権利確定」の注目優待銘柄 ＜株探トップ特集＞,https://kabutan.jp/news/marketnews/?b=n202611301125,kabutan
-,株探,明日の株式相場に向けて＝ＡＩ・半導体株逆襲の号砲は現（うつつ）か幻か,https://kabutan.jp/news/marketnews/?b=n202611301028,kabutan
-,株探,大塚竜太氏【AI関連株は完全復活？　師走相場を大展望】 ＜相場観特集＞,https://kabutan.jp/news/marketnews/?b=n202611301097,kabutan
-,株探,反騰期待【マイナスカイリ】低PER 銘柄リスト36社選出　＜テクニカル特集＞ 11月30日版,https://kabutan.jp/news/marketnews/?b=n202611301005,kabutan
-,株探,レーティング日報【最上位を継続＋目標株価を増額】　(11月30日),https://kabutan.jp/news/marketnews/?b=n202611300976,kabutan
-,株探,【逆風・AI相場への接し方】高値ブレイクが期待薄なら「休むも相場」,https://kabutan.jp/news/marketnews/?b=n202611300257,kabutan
-,株探,【明日の好悪材料】を開示情報でチェック！ (11月30日発表分),https://kabutan.jp/news/marketnews/?b=n202611301135,kabutan
-,株探,★本日の【サプライズ決算】速報 (11月30日),https://kabutan.jp/news/marketnews/?b=n202611300989,kabutan
