@@ -848,7 +848,6 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 2848,グローバルＸ　ＭＳＣＩ　気候変動対応－日本株式　ＥＴＦ,etf,,2848.T,ETF・ETN
 2849,グローバルＸ　Ｍｏｒｎｉｎｇｓｔａｒ　高配当　ＥＳＧ－日本株式　ＥＴＦ,etf,,2849.T,ETF・ETN
 284A,フクヤ建設,stock,,284A.T,PRO Market
-2851,ｉシェアーズ　ＭＳＣＩ　ジャパンＳＲＩ　ＥＴＦ,etf,,2851.T,ETF・ETN
 2852,ｉシェアーズ　グリーンＪリート　ＥＴＦ,etf,,2852.T,ETF・ETN
 2853,ｉシェアーズ　気候リスク調整世界国債　ＥＴＦ（除く日本・為替ヘッジあり）,etf,,2853.T,ETF・ETN
 2854,グローバルＸ　テック・トップ２０－日本株式　ＥＴＦ,etf,,2854.T,ETF・ETN
@@ -2975,6 +2974,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6706,電気興業,stock,,6706.T,プライム（内国株式）
 6707,サンケン電気,stock,,6707.T,プライム（内国株式）
 6718,アイホン,stock,,6718.T,プライム（内国株式）
+671A,NEXT FUNDS CSOP China AI Related Equity (Hong Kong Listed) Index Exchange Traded Fund,etf,,671A.T,yfinanceが列挙した東証銘柄
 6721,ウインテスト,stock,,6721.T,スタンダード（内国株式）
 6723,ルネサスエレクトロニクス,stock,,6723.T,プライム（内国株式）
 6724,セイコーエプソン,stock,,6724.T,プライム（内国株式）
