@@ -1104,7 +1104,6 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 3266,ファンドクリエーショングループ,stock,,3266.T,スタンダード（内国株式）
 3267,フィル・カンパニー,stock,,3267.T,スタンダード（内国株式）
 3269,アドバンス・レジデンス投資法人,reit,,3269.T,REIT・ベンチャーファンド・カントリーファンド・インフラファンド
-326A,ａｅｒｏ　ｌａｂ　ｉｎｔｅｒｎａｔｉｏｎａｌ,stock,,326A.T,PRO Market
 3276,ＪＰＭＣ,stock,,3276.T,プライム（内国株式）
 3277,サンセイランディック,stock,,3277.T,スタンダード（内国株式）
 3279,アクティビア・プロパティーズ投資法人,reit,,3279.T,REIT・ベンチャーファンド・カントリーファンド・インフラファンド
@@ -2710,7 +2709,6 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6286,靜甲,stock,,6286.T,スタンダード（内国株式）
 6287,サトー,stock,,6287.T,プライム（内国株式）
 6289,技研製作所,stock,,6289.T,プライム（内国株式）
-628A,カドー,stock,,628A.T,PRO Market
 6291,日本エアーテック,stock,,6291.T,スタンダード（内国株式）
 6292,カワタ,stock,,6292.T,スタンダード（内国株式）
 6294,オカダアイヨン,stock,,6294.T,プライム（内国株式）
@@ -2773,14 +2771,12 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6376,日機装,stock,,6376.T,プライム（内国株式）
 6378,木村化工機,stock,,6378.T,スタンダード（内国株式）
 6379,レイズネクスト,stock,,6379.T,プライム（内国株式）
-637A,オーリーズ,stock,,637A.T,PRO Market
 6380,オリエンタルチエン工業,stock,,6380.T,スタンダード（内国株式）
 6381,アネスト岩田,stock,,6381.T,プライム（内国株式）
 6382,トリニティ工業,stock,,6382.T,スタンダード（内国株式）
 6383,ダイフク,stock,,6383.T,プライム（内国株式）
 6384,昭和真空,stock,,6384.T,スタンダード（内国株式）
 6387,サムコ,stock,,6387.T,プライム（内国株式）
-638A,ハイネスコーポレーション,stock,,638A.T,PRO Market
 6390,加藤製作所,stock,,6390.T,プライム（内国株式）
 6391,加地テック,stock,,6391.T,スタンダード（内国株式）
 6392,ヤマダコーポレーション,stock,,6392.T,スタンダード（内国株式）
@@ -2972,6 +2968,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6694,ズーム,stock,,6694.T,スタンダード（内国株式）
 6696,トラース・オン・プロダクト,stock,,6696.T,グロース（内国株式）
 6699,ダイヤモンドエレクトリックホールディングス,stock,,6699.T,スタンダード（内国株式）
+669A,"M&A Loyal Advisory Co., Ltd.",stock,,669A.T,yfinanceが列挙した東証銘柄
 6701,日本電気,stock,,6701.T,プライム（内国株式）
 6702,富士通,stock,,6702.T,プライム（内国株式）
 6703,沖電気工業,stock,,6703.T,プライム（内国株式）
@@ -3002,6 +2999,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6754,アンリツ,stock,,6754.T,プライム（内国株式）
 6757,ＯＳＧコーポレーション,stock,,6757.T,スタンダード（内国株式）
 6758,ソニーグループ,stock,,6758.T,プライム（内国株式）
+675A,iShares US Equity Growth & Premium Income Active ETF,etf,,675A.T,yfinanceが列挙した東証銘柄
 6762,ＴＤＫ,stock,,6762.T,プライム（内国株式）
 6763,帝国通信工業,stock,,6763.T,プライム（内国株式）
 6768,タムラ製作所,stock,,6768.T,プライム（内国株式）
@@ -3035,18 +3033,21 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6822,大井電気,stock,,6822.T,スタンダード（内国株式）
 6823,リオン,stock,,6823.T,プライム（内国株式）
 6824,新コスモス電機,stock,,6824.T,スタンダード（内国株式）
+682A,Simplex NYSE Semiconductor Bull 2x ETF,stock,,682A.T,yfinanceが列挙した東証銘柄
 6832,アオイ電子,stock,,6832.T,スタンダード（内国株式）
 6834,精工技研,stock,,6834.T,スタンダード（内国株式）
 6835,アライドテレシスホールディングス,stock,,6835.T,スタンダード（内国株式）
 6836,ぷらっとホーム,stock,,6836.T,スタンダード（内国株式）
 6837,京写,stock,,6837.T,スタンダード（内国株式）
 6838,多摩川ホールディングス,stock,,6838.T,スタンダード（内国株式）
+683A,iFreeETF FANG+ Leveraged (2x) (OTC swap replication),stock,,683A.T,yfinanceが列挙した東証銘柄
 6840,ＡＫＩＢＡホールディングス,stock,,6840.T,スタンダード（内国株式）
 6841,横河電機,stock,,6841.T,プライム（内国株式）
 6844,新電元工業,stock,,6844.T,プライム（内国株式）
 6845,アズビル,stock,,6845.T,プライム（内国株式）
 6848,東亜ディーケーケー,stock,,6848.T,スタンダード（内国株式）
 6849,日本光電工業,stock,,6849.T,プライム（内国株式）
+684A,SMT ETF JPY Interest Rate Fixed Grid (10Year Fixed Interest Rate /OTC Swap),etf,,684A.T,yfinanceが列挙した東証銘柄
 6850,チノー,stock,,6850.T,プライム（内国株式）
 6853,共和電業,stock,,6853.T,スタンダード（内国株式）
 6855,日本電子材料,stock,,6855.T,スタンダード（内国株式）
@@ -3073,6 +3074,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6897,ツインバード,stock,,6897.T,スタンダード（内国株式）
 6898,トミタ電機,stock,,6898.T,スタンダード（内国株式）
 6899,ＡＳＴＩ,stock,,6899.T,スタンダード（内国株式）
+689A,MAXIS Japan Government Bond ETF,stock,,689A.T,yfinanceが列挙した東証銘柄
 6902,デンソー,stock,,6902.T,プライム（内国株式）
 6904,原田工業,stock,,6904.T,スタンダード（内国株式）
 6905,コーセル,stock,,6905.T,プライム（内国株式）
