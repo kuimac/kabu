@@ -394,7 +394,6 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 2055,日和産業,stock,,2055.T,スタンダード（内国株式）
 205A,ロゴスホールディングス,stock,,205A.T,グロース（内国株式）
 2060,フィード・ワン,stock,,2060.T,プライム（内国株式）
-2065,ＮＥＸＴ　ＮＯＴＥＳ　日本株配当貴族（ドルヘッジ、ネットリターン）ＥＴＮ,etf,,2065.T,ETF・ETN
 2067,ＮＥＸＴ　ＮＯＴＥＳ　野村ＡＩビジネス７０（ネットリターン）ＥＴＮ,etf,,2067.T,ETF・ETN
 2068,ＮＥＸＴ　ＮＯＴＥＳ　高ベータ３０（ネットリターン）ＥＴＮ,etf,,2068.T,ETF・ETN
 2069,ＮＥＸＴ　ＮＯＴＥＳ　低ベータ５０（ネットリターン）ＥＴＮ,etf,,2069.T,ETF・ETN
@@ -2551,7 +2550,6 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 603A,アイ・グリッド・ソリューションズ,stock,,603A.T,グロース（内国株式）
 6040,日本スキー場開発,stock,,6040.T,グロース（内国株式）
 6042,ニッキ,stock,,6042.T,スタンダード（内国株式）
-6044,Sanki Service Corporation,stock,,6044.T,yfinanceが列挙した東証銘柄
 6045,レントラックス,stock,,6045.T,グロース（内国株式）
 6046,リンクバル,stock,,6046.T,スタンダード（内国株式）
 6047,Ｇｕｎｏｓｙ,stock,,6047.T,スタンダード（内国株式）
