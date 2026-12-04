@@ -2966,7 +2966,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6694,ズーム,stock,,6694.T,スタンダード（内国株式）
 6696,トラース・オン・プロダクト,stock,,6696.T,グロース（内国株式）
 6699,ダイヤモンドエレクトリックホールディングス,stock,,6699.T,スタンダード（内国株式）
-669A,"M&A Loyal Advisory Co., Ltd.",stock,,669A.T,yfinanceが列挙した東証銘柄
+669A,M&A Loyal Advisory Co Ltd,stock,,669A.T,yfinanceが列挙した東証銘柄
 6701,日本電気,stock,,6701.T,プライム（内国株式）
 6702,富士通,stock,,6702.T,プライム（内国株式）
 6703,沖電気工業,stock,,6703.T,プライム（内国株式）
