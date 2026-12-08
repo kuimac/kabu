@@ -45,7 +45,6 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 1397,ＳＭＤＡＭ　日経２２５上場投信,etf,,1397.T,ETF・ETN
 1398,ＳＭＤＡＭ　東証ＲＥＩＴ指数上場投信,etf,,1398.T,ETF・ETN
 1399,上場インデックスファンドＭＳＣＩ日本株高配当低ボラティリティ,etf,,1399.T,ETF・ETN
-139A,東日本地所,stock,,139A.T,PRO Market
 1401,エムビーエス,stock,,1401.T,グロース（内国株式）
 1407,ウエストホールディングス,stock,,1407.T,スタンダード（内国株式）
 140A,ｉＦｒｅｅＥＴＦ　米国１０年国債先物インバース,etf,,140A.T,ETF・ETN
@@ -3574,7 +3573,6 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 7874,レック,stock,,7874.T,プライム（内国株式）
 7875,竹田ｉＰホールディングス,stock,,7875.T,スタンダード（内国株式）
 7877,永大化工,stock,,7877.T,スタンダード（内国株式）
-7878,光・彩,stock,,7878.T,スタンダード（内国株式）
 7879,ノダ,stock,,7879.T,スタンダード（内国株式）
 7883,サンメッセ,stock,,7883.T,スタンダード（内国株式）
 7885,タカノ,stock,,7885.T,スタンダード（内国株式）
