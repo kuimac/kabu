@@ -2968,7 +2968,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6694,ズーム,stock,,6694.T,スタンダード（内国株式）
 6696,トラース・オン・プロダクト,stock,,6696.T,グロース（内国株式）
 6699,ダイヤモンドエレクトリックホールディングス,stock,,6699.T,スタンダード（内国株式）
-669A,M&A Loyal Advisory Co Ltd,stock,,669A.T,yfinanceが列挙した東証銘柄
+669A,"M&A Loyal Advisory Co., Ltd.",stock,,669A.T,yfinanceが列挙した東証銘柄
 6701,日本電気,stock,,6701.T,プライム（内国株式）
 6702,富士通,stock,,6702.T,プライム（内国株式）
 6703,沖電気工業,stock,,6703.T,プライム（内国株式）
@@ -2981,10 +2981,12 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6724,セイコーエプソン,stock,,6724.T,プライム（内国株式）
 6727,ワコム,stock,,6727.T,プライム（内国株式）
 6728,アルバック,stock,,6728.T,プライム（内国株式）
+672A,GINZA CORPORATION,stock,,672A.T,yfinanceが列挙した東証銘柄
 6730,アクセル,stock,,6730.T,スタンダード（内国株式）
 6731,ピクセラ,stock,,6731.T,スタンダード（内国株式）
 6736,サン電子,stock,,6736.T,スタンダード（内国株式）
 6737,ＥＩＺＯ,stock,,6737.T,プライム（内国株式）
+673A,NOTA INC,stock,,673A.T,yfinanceが列挙した東証銘柄
 6740,ジャパンディスプレイ,stock,,6740.T,プライム（内国株式）
 6741,日本信号,stock,,6741.T,プライム（内国株式）
 6742,京三製作所,stock,,6742.T,プライム（内国株式）
@@ -2992,6 +2994,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6744,能美防災,stock,,6744.T,プライム（内国株式）
 6745,ホーチキ,stock,,6745.T,プライム（内国株式）
 6748,星和電機,stock,,6748.T,スタンダード（内国株式）
+674A,BEYONT LTD,stock,,674A.T,yfinanceが列挙した東証銘柄
 6750,エレコム,stock,,6750.T,プライム（内国株式）
 6752,パナソニック　ホールディングス,stock,,6752.T,プライム（内国株式）
 6753,シャープ,stock,,6753.T,プライム（内国株式）
@@ -3080,11 +3083,13 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6905,コーセル,stock,,6905.T,プライム（内国株式）
 6907,ジオマテック,stock,,6907.T,スタンダード（内国株式）
 6908,イリソ電子工業,stock,,6908.T,プライム（内国株式）
+690A,BLACKROCK JAPAN CO LTD ISHARES,etf,,690A.T,yfinanceが列挙した東証銘柄
 6912,菊水ホールディングス,stock,,6912.T,スタンダード（内国株式）
 6914,オプテックスグループ,stock,,6914.T,プライム（内国株式）
 6915,千代田インテグレ,stock,,6915.T,スタンダード（内国株式）
 6918,アバールデータ,stock,,6918.T,スタンダード（内国株式）
 6919,ケル,stock,,6919.T,スタンダード（内国株式）
+691A,BLACKROCK JAPAN CO LTD ISHARES,etf,,691A.T,yfinanceが列挙した東証銘柄
 6920,レーザーテック,stock,,6920.T,プライム（内国株式）
 6923,スタンレー電気,stock,,6923.T,プライム（内国株式）
 6925,ウシオ電機,stock,,6925.T,プライム（内国株式）
@@ -3092,6 +3097,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6927,ヘリオス　テクノ　ホールディング,stock,,6927.T,スタンダード（内国株式）
 6928,エノモト,stock,,6928.T,スタンダード（内国株式）
 6929,日本セラミック,stock,,6929.T,プライム（内国株式）
+692A,BLACKROCK JAPAN CO LTD ISHARES,etf,,692A.T,yfinanceが列挙した東証銘柄
 6932,遠藤照明,stock,,6932.T,スタンダード（内国株式）
 6941,山一電機,stock,,6941.T,プライム（内国株式）
 6942,ソフィアホールディングス,stock,,6942.T,スタンダード（内国株式）
@@ -3111,9 +3117,11 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6965,浜松ホトニクス,stock,,6965.T,プライム（内国株式）
 6966,三井ハイテック,stock,,6966.T,プライム（内国株式）
 6969,松尾電機,stock,,6969.T,スタンダード（内国株式）
+696A,BLACKROCK JAPAN CO LTD ISHARES,etf,,696A.T,yfinanceが列挙した東証銘柄
 6971,京セラ,stock,,6971.T,プライム（内国株式）
 6976,太陽誘電,stock,,6976.T,プライム（内国株式）
 6977,日本抵抗器製作所,stock,,6977.T,スタンダード（内国株式）
+697A,BLACKROCK JAPAN CO LTD ISHARES,etf,,697A.T,yfinanceが列挙した東証銘柄
 6981,村田製作所,stock,,6981.T,プライム（内国株式）
 6982,リード,stock,,6982.T,スタンダード（内国株式）
 6986,双葉電子工業,stock,,6986.T,プライム（内国株式）
@@ -3132,8 +3140,10 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 7012,川崎重工業,stock,,7012.T,プライム（内国株式）
 7014,名村造船所,stock,,7014.T,スタンダード（内国株式）
 7018,内海造船,stock,,7018.T,スタンダード（内国株式）
+701A,BLACKROCK JAPAN CO LTD ISHARES,etf,,701A.T,yfinanceが列挙した東証銘柄
 7021,ニッチツ,stock,,7021.T,スタンダード（内国株式）
 7022,サノヤスホールディングス,stock,,7022.T,スタンダード（内国株式）
+702A,BLACKROCK JAPAN CO LTD ISHARES,etf,,702A.T,yfinanceが列挙した東証銘柄
 7030,スプリックス,stock,,7030.T,スタンダード（内国株式）
 7031,インバウンドテック,stock,,7031.T,グロース（内国株式）
 7033,マネジメントソリューションズ,stock,,7033.T,プライム（内国株式）
@@ -3143,6 +3153,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 7037,テノ．ホールディングス,stock,,7037.T,スタンダード（内国株式）
 7038,フロンティア・マネジメント,stock,,7038.T,スタンダード（内国株式）
 7039,ブリッジインターナショナルグループ,stock,,7039.T,グロース（内国株式）
+703A,BLACKROCK JAPAN CO LTD ISHARES,etf,,703A.T,yfinanceが列挙した東証銘柄
 7040,サン・ライフホールディング,stock,,7040.T,スタンダード（内国株式）
 7041,ＣＲＧホールディングス,stock,,7041.T,グロース（内国株式）
 7042,アクセスグループ・ホールディングス,stock,,7042.T,スタンダード（内国株式）
@@ -3152,6 +3163,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 7047,ポート,stock,,7047.T,グロース（内国株式）
 7048,ベルトラ,stock,,7048.T,グロース（内国株式）
 7049,識学,stock,,7049.T,グロース（内国株式）
+704A,BLACKROCK JAPAN CO LTD ISHARES,etf,,704A.T,yfinanceが列挙した東証銘柄
 7050,フロンティアインターナショナル,stock,,7050.T,グロース（内国株式）
 7057,エヌ・シー・エヌ,stock,,7057.T,スタンダード（内国株式）
 7058,共栄セキュリティーサービス,stock,,7058.T,スタンダード（内国株式）
@@ -3188,6 +3200,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 7095,Ｍａｃｂｅｅ　Ｐｌａｎｅｔ,stock,,7095.T,プライム（内国株式）
 7096,ステムセル研究所,stock,,7096.T,グロース（内国株式）
 7097,さくらさくプラス,stock,,7097.T,グロース（内国株式）
+709A,BLACKROCK JAPAN CO LTD ISHARES,etf,,709A.T,yfinanceが列挙した東証銘柄
 7102,日本車輌製造,stock,,7102.T,プライム（内国株式）
 7110,クラシコム,stock,,7110.T,グロース（内国株式）
 7111,ＩＮＥＳＴ,stock,,7111.T,スタンダード（内国株式）
