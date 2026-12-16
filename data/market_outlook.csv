@@ -1,14 +1,14 @@
 as_of,source,source_url,published,document_id,market,horizon_date,target,spot,spot_date,spot_source,note
-2026-12-16 02:11:02+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,n225,2026-12,63500,58683.56,2026-12-14,yfinance,
-2026-12-16 02:11:02+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,n225,2027-03,65000,58683.56,2026-12-14,yfinance,
-2026-12-16 02:11:02+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,n225,2027-06,64500,58683.56,2026-12-14,yfinance,
-2026-12-16 02:11:02+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,n225,2027-12,66000,58683.56,2026-12-14,yfinance,
-2026-12-16 02:11:02+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,topix,2026-12,4100,,,,終値が取れなかったので判定に使わない
-2026-12-16 02:11:02+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,topix,2027-03,4200,,,,終値が取れなかったので判定に使わない
-2026-12-16 02:11:02+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,topix,2027-06,4300,,,,終値が取れなかったので判定に使わない
-2026-12-16 02:11:02+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,topix,2027-12,4400,,,,終値が取れなかったので判定に使わない
-2026-12-16 02:11:02+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,spx,2026-12,7700,6948.94,2026-12-15,yfinance,
-2026-12-16 02:11:02+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,spx,2027-03,8000,6948.94,2026-12-15,yfinance,
-2026-12-16 02:11:02+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,spx,2027-06,8150,6948.94,2026-12-15,yfinance,
-2026-12-16 02:11:02+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,spx,2027-12,8300,6948.94,2026-12-15,yfinance,
-2026-12-16 02:11:02+0900,Yahoo Finance,,,,,,,,,yfinance,指数の目標値がなかったので使わない
+2026-12-16 12:01:55+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,n225,2026-12,63500,57484.78,2026-12-16,yfinance,
+2026-12-16 12:01:55+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,n225,2027-03,65000,57484.78,2026-12-16,yfinance,
+2026-12-16 12:01:55+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,n225,2027-06,64500,57484.78,2026-12-16,yfinance,
+2026-12-16 12:01:55+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,n225,2027-12,66000,57484.78,2026-12-16,yfinance,
+2026-12-16 12:01:55+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,topix,2026-12,4100,,,,終値が取れなかったので判定に使わない
+2026-12-16 12:01:55+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,topix,2027-03,4200,,,,終値が取れなかったので判定に使わない
+2026-12-16 12:01:55+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,topix,2027-06,4300,,,,終値が取れなかったので判定に使わない
+2026-12-16 12:01:55+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,topix,2027-12,4400,,,,終値が取れなかったので判定に使わない
+2026-12-16 12:01:55+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,spx,2026-12,7700,6893.46,2026-12-15,yfinance,
+2026-12-16 12:01:55+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,spx,2027-03,8000,6893.46,2026-12-15,yfinance,
+2026-12-16 12:01:55+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,spx,2027-06,8150,6893.46,2026-12-15,yfinance,
+2026-12-16 12:01:55+0900,野村證券,https://www.nomura.co.jp/market/research/pdf/indices.pdf,2026-12-11,MZ014,spx,2027-12,8300,6893.46,2026-12-15,yfinance,
+2026-12-16 12:01:55+0900,Yahoo Finance,,,,,,,,,yfinance,指数の目標値がなかったので使わない
