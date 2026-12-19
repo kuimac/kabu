@@ -6,6 +6,7 @@
 """
 from __future__ import annotations
 
+import argparse
 import sys
 import time
 from dataclasses import dataclass, field
@@ -110,6 +111,48 @@ PATTERNS = [
     Pattern("px_20", "終値と移動平均", "終値が20日線を上抜けで買い、下抜けで売り", "price_ma", (20,)),
     Pattern("px_50", "終値と移動平均", "終値が50日線を上抜けで買い、下抜けで売り", "price_ma", (50,)),
 ]
+EXTRA_PATTERNS = [
+    Pattern("extra_px_75", "終値と移動平均", "終値が75日線を上抜けで買い、下抜けで売り", "price_ma", (75,)),
+    Pattern("extra_ma_25_75", "移動平均クロス", "25日が75日を上抜けで買い、下抜けで売り", "ma_cross", (25, 75)),
+    Pattern(
+        "extra_dip_3_3_3",
+        "前日比の押し目",
+        "前日比-3%以下で買い。買値から+3%以上、または3営業日経過で売り",
+        "dip",
+        (0.03, 0.03, 3),
+    ),
+    Pattern(
+        "extra_dip_3_5_3",
+        "前日比の押し目",
+        "前日比-3%以下で買い。買値から+5%以上、または3営業日経過で売り",
+        "dip",
+        (0.03, 0.05, 3),
+    ),
+    Pattern(
+        "extra_rsi_30_h3",
+        "RSI(14)",
+        "30以下で買い。買った翌営業日から数えて3営業日後の終値で売り",
+        "rsi_hold",
+        (30, 3),
+    ),
+    Pattern(
+        "extra_rsi_30_h5",
+        "RSI(14)",
+        "30以下で買い。買った翌営業日から数えて5営業日後の終値で売り",
+        "rsi_hold",
+        (30, 5),
+    ),
+    Pattern(
+        "extra_gc_5_75",
+        "ゴールデンクロス",
+        "5日が75日を上抜けで買い、終値が75日線を下回ったら売り",
+        "golden",
+        (5, 75),
+    ),
+]
+ALL_PATTERNS = PATTERNS + EXTRA_PATTERNS
+BASE_PATTERN_IDS = {pattern.pattern_id for pattern in PATTERNS}
+EXTRA_PATTERN_IDS = {pattern.pattern_id for pattern in EXTRA_PATTERNS}
 
 
 @dataclass
@@ -374,13 +417,24 @@ def signals_for(pattern: Pattern, history: list[tuple[str, float]], position: Po
             sell = value >= high
     elif kind == "dip":
         drop = pattern.values[0]
+        take = pattern.values[1] if len(pattern.values) > 1 else 0.05
+        hold_days = int(pattern.values[2]) if len(pattern.values) > 2 else 5
         prev = closes[-2]
         change = (closes[-1] / prev - 1.0) if prev else 0.0
         buy = change <= -drop
         if position is not None:
             gain = closes[-1] / position.buy_price - 1.0 if position.buy_price else 0.0
             held = sum(1 for bar_day, _price in history if bar_day > position.buy_date)
-            sell = gain >= 0.05 or held >= 5
+            sell = gain >= take or held >= hold_days
+    elif kind == "rsi_hold":
+        low, hold_days = pattern.values
+        value = rsi14(closes, 14)
+        if value is not None:
+            buy = value <= low
+        if position is not None:
+            # 買った翌営業日を起点に、hold_days 営業日後の終値で売る。
+            held = sum(1 for bar_day, _price in history if bar_day > position.buy_date)
+            sell = held >= int(hold_days) + 1
     elif kind == "golden":
         short_n, long_n = pattern.values
         now_s, now_l = sma(closes, short_n), sma(closes, long_n)
@@ -537,13 +591,63 @@ def run_pattern(
     return summary, account.fills, positions_out
 
 
+def fill_key(row: dict) -> tuple:
+    return (
+        row.get("date"),
+        row.get("symbol"),
+        row.get("side"),
+        row.get("price"),
+        row.get("shares"),
+        row.get("amount"),
+    )
+
+
+def compare_duplicate_ma(
+    summaries: list[dict],
+    fills: list[dict],
+    positions: list[dict],
+) -> None:
+    by_id = {row["pattern_id"]: row for row in summaries}
+    base = by_id.get("ma_25_75")
+    extra = by_id.get("extra_ma_25_75")
+    if base is None or extra is None:
+        raise RuntimeError("移動平均25/75の既存結果または追加結果がありません")
+    keys = ("final_equity", "pnl", "trade_count", "win_count", "cash", "position_value", "min_cash")
+    mismatched = [key for key in keys if base.get(key) != extra.get(key)]
+    base_fills = [fill_key(row) for row in fills if row.get("pattern_id") == "ma_25_75"]
+    extra_fills = [fill_key(row) for row in fills if row.get("pattern_id") == "extra_ma_25_75"]
+    base_pos = [
+        (row.get("symbol"), row.get("shares"), row.get("buy_date"), row.get("market_value"))
+        for row in positions
+        if row.get("pattern_id") == "ma_25_75"
+    ]
+    extra_pos = [
+        (row.get("symbol"), row.get("shares"), row.get("buy_date"), row.get("market_value"))
+        for row in positions
+        if row.get("pattern_id") == "extra_ma_25_75"
+    ]
+    if mismatched or base_fills != extra_fills or base_pos != extra_pos:
+        raise RuntimeError(
+            "追加の移動平均25/75が既存結果と一致しない: "
+            + ",".join(mismatched or ["fills_or_positions"])
+        )
+    print("extra_ma_25_75 matches ma_25_75", flush=True)
+
+
 def verify(
     universe: list[dict[str, str]],
     summaries: list[dict],
     fills: list[dict],
+    positions: list[dict] | None = None,
 ) -> None:
-    if len(summaries) != 15:
-        raise RuntimeError(f"パターン数が {len(summaries)} で、15ではない")
+    expected = len(PATTERNS) + len(EXTRA_PATTERNS)
+    if len(summaries) != expected:
+        raise RuntimeError(f"パターン数が {len(summaries)} で、{expected}ではない")
+    ids = [row.get("pattern_id") for row in summaries]
+    if ids[: len(PATTERNS)] != [pattern.pattern_id for pattern in PATTERNS]:
+        raise RuntimeError("既存15パターンの並びが変わっている")
+    if set(ids[len(PATTERNS) :]) != EXTRA_PATTERN_IDS:
+        raise RuntimeError("追加パターンのIDが揃っていない")
     if any(row.get("asset_type") == "fund" for row in universe):
         raise RuntimeError("投信が対象に入っている")
     fund_symbols = {
@@ -559,13 +663,45 @@ def verify(
             raise RuntimeError(f"{row['pattern_id']} の資金がマイナス")
         if float(row["final_equity"]) < -1e-9:
             raise RuntimeError(f"{row['pattern_id']} の最終資産がマイナス")
+    compare_duplicate_ma(summaries, fills, positions or [])
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="架空取引の計算。実際の注文は出さない。")
+    parser.add_argument(
+        "--saved",
+        action="store_true",
+        help="保存済みの対象銘柄と日足だけで計算し、差分取得しない",
+    )
+    return parser.parse_args()
+
+
+def assert_base_unchanged(previous: list[dict], summaries: list[dict]) -> None:
+    prev_base = [row for row in previous if row.get("pattern_id") in BASE_PATTERN_IDS]
+    new_base = [row for row in summaries if row.get("pattern_id") in BASE_PATTERN_IDS]
+    if len(prev_base) != 15:
+        return
+    keys = ("pattern_id", "final_equity", "pnl", "trade_count", "win_count", "cash", "position_value", "min_cash")
+    for old, new in zip(prev_base, new_base):
+        diffs = [key for key in keys if old.get(key) != new.get(key)]
+        if diffs:
+            raise RuntimeError(f"既存パターン {old.get('pattern_id')} の結果が変わった: {','.join(diffs)}")
 
 
 def main() -> int:
-    universe = select_universe()
-    if not universe:
-        raise RuntimeError("対象銘柄がありません")
-    refresh_target_bars(universe)
+    args = parse_args()
+    previous_summaries = read_csv(DATA / "paper_summary.csv")
+    previous_meta = read_csv(DATA / "paper_meta.csv")
+    if args.saved:
+        universe = read_csv(DATA / "paper_universe.csv")
+        if not universe:
+            raise RuntimeError("保存済みの対象銘柄がありません")
+        print(f"saved universe={len(universe)}", flush=True)
+    else:
+        universe = select_universe()
+        if not universe:
+            raise RuntimeError("対象銘柄がありません")
+        refresh_target_bars(universe)
     fx = load_daily(FX_PATH) if any(row["currency"] == "USD" for row in universe) else []
     series_map: dict[str, list[tuple[str, float]]] = {}
     bars_start = None
@@ -577,7 +713,21 @@ def main() -> int:
         if points:
             bars_start = points[0][0] if bars_start is None else min(bars_start, points[0][0])
             bars_end = points[-1][0] if bars_end is None else max(bars_end, points[-1][0])
-    trade_start, trade_end, days = trade_window(series_map)
+    if args.saved and previous_meta:
+        trade_start = previous_meta[0].get("trade_start") or ""
+        trade_end = previous_meta[0].get("trade_end") or ""
+        days = sorted(
+            {
+                day
+                for points in series_map.values()
+                for day, _price in points
+                if trade_start <= day <= trade_end
+            }
+        )
+        if not days:
+            raise RuntimeError("保存済み売買期間の日足がありません")
+    else:
+        trade_start, trade_end, days = trade_window(series_map)
     used_start = None
     used_end = None
     for points in series_map.values():
@@ -590,7 +740,7 @@ def main() -> int:
     summaries: list[dict] = []
     fills: list[dict] = []
     positions: list[dict] = []
-    for pattern in PATTERNS:
+    for pattern in ALL_PATTERNS:
         summary, pattern_fills, pattern_positions = run_pattern(pattern, universe, series_map, days)
         summaries.append(summary)
         fills.extend(pattern_fills)
@@ -600,7 +750,15 @@ def main() -> int:
             f"trades={summary['trade_count']} wins={summary['win_count']}",
             flush=True,
         )
-    verify(universe, summaries, fills)
+    verify(universe, summaries, fills, positions)
+    if args.saved:
+        assert_base_unchanged(previous_summaries, summaries)
+        if previous_meta:
+            meta = previous_meta[0]
+            if (used_start or trade_start) != meta.get("trade_start") or (used_end or trade_end) != meta.get("trade_end"):
+                raise RuntimeError("保存済みの売買期間が変わった")
+            if str(len(universe)) != (meta.get("universe_count") or str(len(universe))):
+                raise RuntimeError("保存済みの対象銘柄数が変わった")
 
     as_of = now_jst().isoformat(timespec="seconds")
     write_csv(DATA / "paper_universe.csv", universe, UNIVERSE_FIELDS)
