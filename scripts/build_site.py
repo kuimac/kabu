@@ -22,6 +22,7 @@ SUBPAGES = [
     ("instruments.html", "銘柄一覧", "instruments"),
     ("holdings.html", "保有", "holdings"),
     ("trades.html", "売買履歴", "trades"),
+    ("paper.html", "架空取引", "paper"),
     ("accum.html", "積立", "accum"),
     ("cashflow.html", "資金スケジュール", "cashflow"),
 ]
@@ -1920,6 +1921,194 @@ def symbol_page(row: dict, history: list[dict], prefix: str, analysis: dict | No
     return body, json.dumps(chart, ensure_ascii=False)
 
 
+def paper_yen(raw: str) -> str:
+    try:
+        return f"{float(raw):,.0f}"
+    except (TypeError, ValueError):
+        return "—"
+
+
+def paper_signed(raw: str) -> str:
+    try:
+        return f"{float(raw):+,.0f}"
+    except (TypeError, ValueError):
+        return "—"
+
+
+def paper_page() -> str:
+    meta_rows = read_csv(DATA / "paper_meta.csv")
+    universe = read_csv(DATA / "paper_universe.csv")
+    summaries = read_csv(DATA / "paper_summary.csv")
+    fills = read_csv(DATA / "paper_fills.csv")
+    positions = read_csv(DATA / "paper_positions.csv")
+    meta = meta_rows[0] if meta_rows else {}
+    intro = (
+        "<p>架空の取引であり、実際の注文ではない。</p>"
+        "<p class=\"muted\">開始資金は各パターン 100,000円。1回の買いは 20,000円の一定額。"
+        "現金が2万円未満なら買わない。手数料なし。空売りなし。端株可。"
+        "同じ銘柄は同時に複数持たない。売りではその銘柄の保有を全部売る。"
+        "シグナルはその日の終値で判定し、同じ終値で約定する。"
+        "期間末日に残った建玉は最終日の終値で評価し、損益に含める。決済しない場合も評価額を出す。</p>"
+    )
+    if not summaries:
+        return (
+            "<section>"
+            + subpage_nav("paper.html")
+            + intro
+            + "<p>架空取引の結果はまだありません。</p></section>"
+        )
+
+    source_label = {"holding": "保有の株式", "buy_candidate": "強い買い候補"}
+    universe_rows = []
+    for row in universe:
+        universe_rows.append(
+            "<tr><td>"
+            + esc(row.get("symbol"))
+            + "</td><td>"
+            + esc(row.get("name"))
+            + "</td><td>"
+            + esc(source_label.get(row.get("source") or "", row.get("source") or ""))
+            + "</td></tr>"
+        )
+    summary_rows = []
+    for row in summaries:
+        pnl = to_float(row.get("pnl"))
+        summary_rows.append(
+            "<tr><td>"
+            + esc(row.get("method"))
+            + "</td><td>"
+            + esc(row.get("params"))
+            + '</td><td class="num">'
+            + paper_yen(row.get("final_equity") or "")
+            + '</td><td class="num '
+            + pnl_class(pnl)
+            + '">'
+            + paper_signed(row.get("pnl") or "")
+            + '</td><td class="num">'
+            + esc(row.get("trade_count") or "0")
+            + '</td><td class="num">'
+            + esc(row.get("win_count") or "0")
+            + "</td></tr>"
+        )
+
+    fills_by_pattern: dict[str, list[dict]] = {}
+    for row in fills:
+        fills_by_pattern.setdefault(row.get("pattern_id") or "", []).append(row)
+    positions_by_pattern: dict[str, list[dict]] = {}
+    for row in positions:
+        positions_by_pattern.setdefault(row.get("pattern_id") or "", []).append(row)
+
+    detail_blocks = []
+    for row in summaries:
+        pattern_id = row.get("pattern_id") or ""
+        fill_rows = []
+        for fill in fills_by_pattern.get(pattern_id, []):
+            fill_rows.append(
+                "<tr><td>"
+                + esc(fill.get("date"))
+                + "</td><td>"
+                + esc(fill.get("name"))
+                + '</td><td class="code">'
+                + esc(fill.get("symbol"))
+                + "</td><td>"
+                + esc(fill.get("side"))
+                + '</td><td class="num">'
+                + esc(fill.get("price"))
+                + '</td><td class="num">'
+                + esc(fill.get("shares"))
+                + '</td><td class="num">'
+                + paper_yen(fill.get("amount") or "")
+                + "</td></tr>"
+            )
+        fill_table = (
+            '<div class="table-wrap"><table><thead><tr><th>日付</th><th>銘柄</th><th>番号</th><th>売買</th><th>価格</th><th>株数</th><th>金額</th></tr></thead><tbody>'
+            + "".join(fill_rows)
+            + "</tbody></table></div>"
+            if fill_rows
+            else "<p class=\"muted\">この期間の約定はありません。</p>"
+        )
+        pos_rows = []
+        for pos in positions_by_pattern.get(pattern_id, []):
+            unreal = to_float(pos.get("unrealized"))
+            pos_rows.append(
+                "<tr><td>"
+                + esc(pos.get("name"))
+                + '</td><td class="code">'
+                + esc(pos.get("symbol"))
+                + "</td><td>"
+                + esc(pos.get("buy_date"))
+                + '</td><td class="num">'
+                + esc(pos.get("shares"))
+                + '</td><td class="num">'
+                + esc(pos.get("last_price"))
+                + '</td><td class="num">'
+                + paper_yen(pos.get("market_value") or "")
+                + '</td><td class="num '
+                + pnl_class(unreal)
+                + '">'
+                + paper_signed(pos.get("unrealized") or "")
+                + "</td></tr>"
+            )
+        pos_table = (
+            "<h4>期末の建玉評価</h4>"
+            '<div class="table-wrap"><table><thead><tr><th>銘柄</th><th>番号</th><th>買った日</th><th>株数</th><th>最終終値</th><th>評価額</th><th>評価損益</th></tr></thead><tbody>'
+            + "".join(pos_rows)
+            + "</tbody></table></div>"
+            if pos_rows
+            else "<p class=\"muted\">期末に残った建玉はありません。</p>"
+        )
+        detail_blocks.append(
+            "<details class=\"paper-pattern\"><summary>"
+            + esc(row.get("method"))
+            + " / "
+            + esc(row.get("params"))
+            + "　最終資産 "
+            + paper_yen(row.get("final_equity") or "")
+            + "円　損益 "
+            + paper_signed(row.get("pnl") or "")
+            + "円</summary>"
+            + "<p class=\"muted\">現金 "
+            + paper_yen(row.get("cash") or "")
+            + "円、建玉評価 "
+            + paper_yen(row.get("position_value") or "")
+            + "円。売買回数 "
+            + esc(row.get("trade_count") or "0")
+            + "、勝ちトレード "
+            + esc(row.get("win_count") or "0")
+            + "。</p>"
+            + "<h4>約定一覧</h4>"
+            + fill_table
+            + pos_table
+            + "</details>"
+        )
+
+    body = (
+        "<section>"
+        + subpage_nav("paper.html")
+        + intro
+        + "<h2>対象と期間</h2>"
+        + "<p>対象銘柄 "
+        + esc(meta.get("universe_count") or str(len(universe)))
+        + "件。投信は含めていません。保有の株式と、今回の強い買い候補（買い検討）です。</p>"
+        + "<p>売買に使った日足の期間: "
+        + esc(meta.get("trade_start") or "—")
+        + " 〜 "
+        + esc(meta.get("trade_end") or "—")
+        + "。移動平均の計算には、この期間より前の保存済み日足も使っています。</p>"
+        + '<div class="table-wrap"><table><thead><tr><th>番号</th><th>銘柄</th><th>区分</th></tr></thead><tbody>'
+        + "".join(universe_rows)
+        + "</tbody></table></div>"
+        + "<h2>15パターンの結果</h2>"
+        + '<div class="table-wrap"><table class="wide"><thead><tr><th>手法</th><th>パラメータ</th><th>最終資産</th><th>損益</th><th>売買回数</th><th>勝ちトレード数</th></tr></thead><tbody>'
+        + "".join(summary_rows)
+        + "</tbody></table></div>"
+        + "<h2>約定と期末評価</h2>"
+        + "".join(detail_blocks)
+        + "</section>"
+    )
+    return body
+
+
 def main(symbols: bool = True) -> int:
     ensure_data_dir()
     holdings = read_csv(DATA / "holdings.csv")
@@ -1993,6 +2182,13 @@ def main(symbols: bool = True) -> int:
             "売買履歴",
             "trades",
             "<section>" + subpage_nav("trades.html") + trades_block(trades, 0, "", "") + "</section>",
+            updated,
+            None,
+        ),
+        "paper.html": layout(
+            "架空取引",
+            "paper",
+            paper_page(),
             updated,
             None,
         ),

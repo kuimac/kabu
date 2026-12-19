@@ -17,6 +17,7 @@ SCRIPTS = [
     "fetch_outlook.py",
     "rank_ideas.py",
     "fetch_idea_news.py",
+    "paper_trade.py",
     "build_site.py",
 ]
 
