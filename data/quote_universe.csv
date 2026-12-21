@@ -1102,6 +1102,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 3266,ファンドクリエーショングループ,stock,,3266.T,スタンダード（内国株式）
 3267,フィル・カンパニー,stock,,3267.T,スタンダード（内国株式）
 3269,アドバンス・レジデンス投資法人,reit,,3269.T,REIT・ベンチャーファンド・カントリーファンド・インフラファンド
+326A,ａｅｒｏ　ｌａｂ　ｉｎｔｅｒｎａｔｉｏｎａｌ,stock,,326A.T,PRO Market
 3276,ＪＰＭＣ,stock,,3276.T,プライム（内国株式）
 3277,サンセイランディック,stock,,3277.T,スタンダード（内国株式）
 3279,アクティビア・プロパティーズ投資法人,reit,,3279.T,REIT・ベンチャーファンド・カントリーファンド・インフラファンド
@@ -2704,6 +2705,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6286,靜甲,stock,,6286.T,スタンダード（内国株式）
 6287,サトー,stock,,6287.T,プライム（内国株式）
 6289,技研製作所,stock,,6289.T,プライム（内国株式）
+628A,カドー,stock,,628A.T,PRO Market
 6291,日本エアーテック,stock,,6291.T,スタンダード（内国株式）
 6292,カワタ,stock,,6292.T,スタンダード（内国株式）
 6294,オカダアイヨン,stock,,6294.T,プライム（内国株式）
@@ -2766,12 +2768,14 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6376,日機装,stock,,6376.T,プライム（内国株式）
 6378,木村化工機,stock,,6378.T,スタンダード（内国株式）
 6379,レイズネクスト,stock,,6379.T,プライム（内国株式）
+637A,オーリーズ,stock,,637A.T,PRO Market
 6380,オリエンタルチエン工業,stock,,6380.T,スタンダード（内国株式）
 6381,アネスト岩田,stock,,6381.T,プライム（内国株式）
 6382,トリニティ工業,stock,,6382.T,スタンダード（内国株式）
 6383,ダイフク,stock,,6383.T,プライム（内国株式）
 6384,昭和真空,stock,,6384.T,スタンダード（内国株式）
 6387,サムコ,stock,,6387.T,プライム（内国株式）
+638A,ハイネスコーポレーション,stock,,638A.T,PRO Market
 6390,加藤製作所,stock,,6390.T,プライム（内国株式）
 6391,加地テック,stock,,6391.T,スタンダード（内国株式）
 6392,ヤマダコーポレーション,stock,,6392.T,スタンダード（内国株式）
@@ -3000,6 +3004,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6763,帝国通信工業,stock,,6763.T,プライム（内国株式）
 6768,タムラ製作所,stock,,6768.T,プライム（内国株式）
 6769,ザインエレクトロニクス,stock,,6769.T,スタンダード（内国株式）
+676A,SMARTNEWS INC,stock,,676A.T,yfinanceが列挙した東証銘柄
 6770,アルプスアルパイン,stock,,6770.T,プライム（内国株式）
 6771,池上通信機,stock,,6771.T,スタンダード（内国株式）
 6772,東京コスモス電機,stock,,6772.T,スタンダード（内国株式）
@@ -3008,6 +3013,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6777,ｓａｎｔｅｃ　Ｈｏｌｄｉｎｇｓ,stock,,6777.T,スタンダード（内国株式）
 6778,アルチザネットワークス,stock,,6778.T,スタンダード（内国株式）
 6779,日本電波工業,stock,,6779.T,プライム（内国株式）
+677A,FOLIO HOLDINGS CO LTD,stock,,677A.T,yfinanceが列挙した東証銘柄
 6785,鈴木,stock,,6785.T,プライム（内国株式）
 6786,ＲＶＨ,stock,,6786.T,スタンダード（内国株式）
 6787,メイコー,stock,,6787.T,プライム（内国株式）
@@ -3059,6 +3065,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6866,日置電機,stock,,6866.T,プライム（内国株式）
 6867,リーダー電子,stock,,6867.T,スタンダード（内国株式）
 6869,シスメックス,stock,,6869.T,プライム（内国株式）
+686A,IG HOLDINGS CORPORATION,stock,,686A.T,yfinanceが列挙した東証銘柄
 6870,日本フェンオール,stock,,6870.T,スタンダード（内国株式）
 6871,日本マイクロニクス,stock,,6871.T,プライム（内国株式）
 6874,協立電機,stock,,6874.T,スタンダード（内国株式）
@@ -3066,6 +3073,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6877,ＯＢＡＲＡ　ＧＲＯＵＰ,stock,,6877.T,スタンダード（内国株式）
 6882,三社電機製作所,stock,,6882.T,スタンダード（内国株式）
 6888,アクモス,stock,,6888.T,スタンダード（内国株式）
+688A,CONNECTY INC,stock,,688A.T,yfinanceが列挙した東証銘柄
 6890,フェローテック,stock,,6890.T,スタンダード（内国株式）
 6894,パルステック工業,stock,,6894.T,スタンダード（内国株式）
 6897,ツインバード,stock,,6897.T,スタンダード（内国株式）
@@ -3093,19 +3101,19 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6929,日本セラミック,stock,,6929.T,プライム（内国株式）
 692A,iShares MSCI Japan Electronic Components & Precision Instruments Top 10 ETF,etf,,692A.T,yfinanceが列挙した東証銘柄
 6932,遠藤照明,stock,,6932.T,スタンダード（内国株式）
-693A,iShares MSCI Japan Telecommunication Services Top 10 ETF,stock,,693A.T,yfinanceが列挙した東証銘柄
+693A,iShares MSCI Japan Telecommunication Services Top 10 ETF,etf,,693A.T,yfinanceが列挙した東証銘柄
 6941,山一電機,stock,,6941.T,プライム（内国株式）
 6942,ソフィアホールディングス,stock,,6942.T,スタンダード（内国株式）
 6943,ＮＫＫスイッチズ,stock,,6943.T,スタンダード（内国株式）
 6946,日本アビオニクス,stock,,6946.T,スタンダード（内国株式）
 6947,図研,stock,,6947.T,プライム（内国株式）
-694A,iShares MSCI Japan Games & Entertainment Top 10 ETF,stock,,694A.T,yfinanceが列挙した東証銘柄
+694A,iShares MSCI Japan Games & Entertainment Top 10 ETF,etf,,694A.T,yfinanceが列挙した東証銘柄
 6951,日本電子,stock,,6951.T,プライム（内国株式）
 6952,カシオ計算機,stock,,6952.T,プライム（内国株式）
 6954,ファナック,stock,,6954.T,プライム（内国株式）
 6955,ＦＤＫ,stock,,6955.T,スタンダード（内国株式）
 6958,日本シイエムケイ,stock,,6958.T,プライム（内国株式）
-695A,iShares MSCI Japan Consumer Electronics Top 10 ETF,stock,,695A.T,yfinanceが列挙した東証銘柄
+695A,iShares MSCI Japan Consumer Electronics Top 10 ETF,etf,,695A.T,yfinanceが列挙した東証銘柄
 6960,フクダ電子,stock,,6960.T,スタンダード（内国株式）
 6961,エンプラス,stock,,6961.T,プライム（内国株式）
 6962,大真空,stock,,6962.T,プライム（内国株式）
@@ -3124,7 +3132,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6986,双葉電子工業,stock,,6986.T,プライム（内国株式）
 6988,日東電工,stock,,6988.T,プライム（内国株式）
 6989,北陸電気工業,stock,,6989.T,スタンダード（内国株式）
-698A,iShares MSCI Japan Automobiles & Components Top 10 ETF,stock,,698A.T,yfinanceが列挙した東証銘柄
+698A,iShares MSCI Japan Automobiles & Components Top 10 ETF,etf,,698A.T,yfinanceが列挙した東証銘柄
 6993,大黒屋ホールディングス,stock,,6993.T,スタンダード（内国株式）
 6994,指月電機製作所,stock,,6994.T,スタンダード（内国株式）
 6995,東海理化電機製作所,stock,,6995.T,プライム（内国株式）
@@ -3132,10 +3140,10 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 6997,日本ケミコン,stock,,6997.T,プライム（内国株式）
 6998,日本タングステン,stock,,6998.T,スタンダード（内国株式）
 6999,ＫＯＡ,stock,,6999.T,プライム（内国株式）
-699A,iShares MSCI Japan Chemicals Top 10 ETF,stock,,699A.T,yfinanceが列挙した東証銘柄
+699A,iShares MSCI Japan Chemicals Top 10 ETF,etf,,699A.T,yfinanceが列挙した東証銘柄
 7003,三井Ｅ＆Ｓ,stock,,7003.T,プライム（内国株式）
 7004,カナデビア,stock,,7004.T,プライム（内国株式）
-700A,iShares MSCI Japan Metals & Mining Top 10 ETF,stock,,700A.T,yfinanceが列挙した東証銘柄
+700A,iShares MSCI Japan Metals & Mining Top 10 ETF,etf,,700A.T,yfinanceが列挙した東証銘柄
 7011,三菱重工業,stock,,7011.T,プライム（内国株式）
 7012,川崎重工業,stock,,7012.T,プライム（内国株式）
 7014,名村造船所,stock,,7014.T,スタンダード（内国株式）
@@ -3168,7 +3176,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 7057,エヌ・シー・エヌ,stock,,7057.T,スタンダード（内国株式）
 7058,共栄セキュリティーサービス,stock,,7058.T,スタンダード（内国株式）
 7059,コプロ・ホールディングス,stock,,7059.T,プライム（内国株式）
-705A,iShares MSCI Japan Consumer Staples Top 10 ETF,stock,,705A.T,yfinanceが列挙した東証銘柄
+705A,iShares MSCI Japan Consumer Staples Top 10 ETF,etf,,705A.T,yfinanceが列挙した東証銘柄
 7060,ギークス,stock,,7060.T,スタンダード（内国株式）
 7061,日本ホスピスホールディングス,stock,,7061.T,グロース（内国株式）
 7062,フレアス,stock,,7062.T,グロース（内国株式）
@@ -3179,7 +3187,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 7067,ブランディングテクノロジー,stock,,7067.T,グロース（内国株式）
 7068,フィードフォースグループ,stock,,7068.T,グロース（内国株式）
 7069,サイバー・バズ,stock,,7069.T,グロース（内国株式）
-706A,iShares MSCI Japan Healthcare Equipment & Services Top 10 ETF,stock,,706A.T,yfinanceが列挙した東証銘柄
+706A,iShares MSCI Japan Healthcare Equipment & Services Top 10 ETF,etf,,706A.T,yfinanceが列挙した東証銘柄
 7071,アンビスホールディングス,stock,,7071.T,プライム（内国株式）
 7072,インティメート・マージャー,stock,,7072.T,グロース（内国株式）
 7073,ジェイック,stock,,7073.T,グロース（内国株式）
@@ -3188,7 +3196,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 7077,ＡＬｉＮＫインターネット,stock,,7077.T,グロース（内国株式）
 7078,ＩＮＣＬＵＳＩＶＥ　Ｈｏｌｄｉｎｇｓ,stock,,7078.T,グロース（内国株式）
 7079,ＷＤＢココ,stock,,7079.T,グロース（内国株式）
-707A,iShares MSCI Japan Pharmaceuticals Top 10 ETF,stock,,707A.T,yfinanceが列挙した東証銘柄
+707A,iShares MSCI Japan Pharmaceuticals Top 10 ETF,etf,,707A.T,yfinanceが列挙した東証銘柄
 7080,スポーツフィールド,stock,,7080.T,グロース（内国株式）
 7081,コーユーレンティア,stock,,7081.T,スタンダード（内国株式）
 7083,ＡＨＣグループ,stock,,7083.T,グロース（内国株式）
@@ -3196,7 +3204,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 7085,カーブスホールディングス,stock,,7085.T,プライム（内国株式）
 7087,ウイルテック,stock,,7087.T,スタンダード（内国株式）
 7089,フォースタートアップス,stock,,7089.T,グロース（内国株式）
-708A,iShares MSCI Japan Electric & Gas Utilities Top 10 ETF,stock,,708A.T,yfinanceが列挙した東証銘柄
+708A,iShares MSCI Japan Electric & Gas Utilities Top 10 ETF,etf,,708A.T,yfinanceが列挙した東証銘柄
 7090,リグア,stock,,7090.T,グロース（内国株式）
 7091,リビングプラットフォーム,stock,,7091.T,グロース（内国株式）
 7093,アディッシュ,stock,,7093.T,グロース（内国株式）
@@ -3206,6 +3214,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 7097,さくらさくプラス,stock,,7097.T,グロース（内国株式）
 709A,iShares MSCI Japan Energy Top 10 ETF,etf,,709A.T,yfinanceが列挙した東証銘柄
 7102,日本車輌製造,stock,,7102.T,プライム（内国株式）
+710A,GROWTH VERSE CO LTD,stock,,710A.T,yfinanceが列挙した東証銘柄
 7110,クラシコム,stock,,7110.T,グロース（内国株式）
 7111,ＩＮＥＳＴ,stock,,7111.T,スタンダード（内国株式）
 7112,キューブ,stock,,7112.T,グロース（内国株式）
@@ -3231,16 +3240,19 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 714A,Nissay ETF Nikkei High Dividend Yield Stock 30,etf,,714A.T,yfinanceが列挙した東証銘柄
 7150,島根銀行,stock,,7150.T,スタンダード（内国株式）
 7157,ライフネット生命保険,stock,,7157.T,プライム（内国株式）
+715A,SMT ETF Japan Equity Momentum Fund,etf,,715A.T,yfinanceが列挙した東証銘柄
 7161,じもとホールディングス,stock,,7161.T,スタンダード（内国株式）
 7162,アストマックス,stock,,7162.T,スタンダード（内国株式）
 7164,全国保証,stock,,7164.T,プライム（内国株式）
 7167,めぶきフィナンシャルグループ,stock,,7167.T,プライム（内国株式）
+716A,LANDPIA INC,stock,,716A.T,yfinanceが列挙した東証銘柄
 7170,中央インターナショナルグループ,stock,,7170.T,PRO Market
 7172,ジャパンインベストメントアドバイザー,stock,,7172.T,プライム（内国株式）
 7173,東京きらぼしフィナンシャルグループ,stock,,7173.T,プライム（内国株式）
 7175,今村証券,stock,,7175.T,スタンダード（内国株式）
 7176,シンプレクス・ファイナンシャル・ホールディングス,stock,,7176.T,PRO Market
 7177,ＧＭＯフィナンシャルホールディングス,stock,,7177.T,スタンダード（内国株式）
+717A,AmovaETF Nikkei Trading Company Stock Top 10,etf,,717A.T,yfinanceが列挙した東証銘柄
 7180,九州フィナンシャルグループ,stock,,7180.T,プライム（内国株式）
 7181,かんぽ生命保険,stock,,7181.T,プライム（内国株式）
 7182,ゆうちょ銀行,stock,,7182.T,プライム（内国株式）
@@ -3249,6 +3261,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 7186,横浜フィナンシャルグループ,stock,,7186.T,プライム（内国株式）
 7187,ジェイリース,stock,,7187.T,プライム（内国株式）
 7189,西日本フィナンシャルホールディングス,stock,,7189.T,プライム（内国株式）
+718A,iFreeETF Japan Bond Index (DBI Composite),etf,,718A.T,yfinanceが列挙した東証銘柄
 7191,イントラスト,stock,,7191.T,スタンダード（内国株式）
 7192,日本モーゲージサービス,stock,,7192.T,スタンダード（内国株式）
 7196,Ｃａｓａ,stock,,7196.T,スタンダード（内国株式）
