@@ -3,12 +3,11 @@ ihi,IHI,holding,stock,7013.T,JPY
 nvda,エヌビディア,holding,stock,NVDA,USD
 4183,三井化学,holding,stock,4183.T,JPY
 267A,トワライズ,buy_candidate,stock,267A.T,JPY
-4388,エーアイ,buy_candidate,stock,4388.T,JPY
 2975,スター・マイカ・ホールディングス,buy_candidate,stock,2975.T,JPY
+4388,エーアイ,buy_candidate,stock,4388.T,JPY
 2291,福留ハム,buy_candidate,stock,2291.T,JPY
-2991,ランドネット,buy_candidate,stock,2991.T,JPY
 8923,トーセイ,buy_candidate,stock,8923.T,JPY
-7494,コナカ,buy_candidate,stock,7494.T,JPY
+2991,ランドネット,buy_candidate,stock,2991.T,JPY
 5699,イボキン,buy_candidate,stock,5699.T,JPY
 9832,オートバックスセブン,buy_candidate,stock,9832.T,JPY
 2193,クックパッド,buy_candidate,stock,2193.T,JPY
@@ -30,5 +29,6 @@ nvda,エヌビディア,holding,stock,NVDA,USD
 6343,フリージア・マクロス,buy_candidate,stock,6343.T,JPY
 5357,ヨータイ,buy_candidate,stock,5357.T,JPY
 5711,三菱マテリアル,buy_candidate,stock,5711.T,JPY
+9539,京葉瓦斯,buy_candidate,stock,9539.T,JPY
 8617,光世証券,buy_candidate,stock,8617.T,JPY
-2768,双日,buy_candidate,stock,2768.T,JPY
+4222,児玉化学工業,buy_candidate,stock,4222.T,JPY
