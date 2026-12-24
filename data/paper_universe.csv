@@ -2,28 +2,28 @@ symbol,name,source,asset_type,yahoo_ticker,currency
 ihi,IHI,holding,stock,7013.T,JPY
 nvda,エヌビディア,holding,stock,NVDA,USD
 4183,三井化学,holding,stock,4183.T,JPY
+5194,相模ゴム工業,buy_candidate,stock,5194.T,JPY
 267A,トワライズ,buy_candidate,stock,267A.T,JPY
-4875,メディシノバ・インク,buy_candidate,foreign_stock,4875.T,JPY
+2291,福留ハム,buy_candidate,stock,2291.T,JPY
 2991,ランドネット,buy_candidate,stock,2991.T,JPY
 5832,ちゅうぎんフィナンシャルグループ,buy_candidate,stock,5832.T,JPY
 8425,みずほリース,buy_candidate,stock,8425.T,JPY
 4623,アサヒペン,buy_candidate,stock,4623.T,JPY
-6029,アトラグループ,buy_candidate,stock,6029.T,JPY
 2784,アルフレッサ　ホールディングス,buy_candidate,stock,2784.T,JPY
 8844,コスモスイニシア,buy_candidate,stock,8844.T,JPY
-4956,コニシ,buy_candidate,stock,4956.T,JPY
+3435,サンコーテクノ,buy_candidate,stock,3435.T,JPY
 9158,シーユーシー,buy_candidate,stock,9158.T,JPY
 6445,ジャノメ,buy_candidate,stock,6445.T,JPY
-7372,デコルテ・ホールディングス,buy_candidate,stock,7372.T,JPY
+9830,トラスコ中山,buy_candidate,stock,9830.T,JPY
 7987,ナカバヤシ,buy_candidate,stock,7987.T,JPY
 5184,ニチリン,buy_candidate,stock,5184.T,JPY
 4809,パラカ,buy_candidate,stock,4809.T,JPY
 8860,フジ住宅,buy_candidate,stock,8860.T,JPY
 4998,フマキラー,buy_candidate,stock,4998.T,JPY
-3284,フージャースホールディングス,buy_candidate,stock,3284.T,JPY
+339A,プログレス・テクノロジーズ　グループ,buy_candidate,stock,339A.T,JPY
+5902,ホッカン,buy_candidate,stock,5902.T,JPY
 7280,ミツバ,buy_candidate,stock,7280.T,JPY
 7130,ヤマエグループホールディングス,buy_candidate,stock,7130.T,JPY
-3139,ラクト・ジャパン,buy_candidate,stock,3139.T,JPY
 8944,ランドビジネス,buy_candidate,stock,8944.T,JPY
 7752,リコー,buy_candidate,stock,7752.T,JPY
 2735,ワッツ,buy_candidate,stock,2735.T,JPY
@@ -31,4 +31,4 @@ nvda,エヌビディア,holding,stock,NVDA,USD
 5408,中山製鋼所,buy_candidate,stock,5408.T,JPY
 8818,京阪神ビルディング,buy_candidate,stock,8818.T,JPY
 4005,住友化学,buy_candidate,stock,4005.T,JPY
-8617,光世証券,buy_candidate,stock,8617.T,JPY
+9537,北陸瓦斯,buy_candidate,stock,9537.T,JPY
