@@ -146,7 +146,6 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 1580,日経平均ベア上場投信,etf,,1580.T,ETF・ETN
 1585,ｉＦｒｅｅＥＴＦ　ＴＯＰＩＸ　Ｅｘ－Ｆｉｎａｎｃｉａｌｓ,etf,,1585.T,ETF・ETN
 1586,上場インデックスファンドＴＯＰＩＸ　Ｅｘ－Ｆｉｎａｎｃｉａｌｓ,etf,,1586.T,ETF・ETN
-158A,エクセリ,stock,,158A.T,PRO Market
 1591,ＮＥＸＴ　ＦＵＮＤＳ　ＪＰＸ日経インデックス４００連動型上場投信,etf,,1591.T,ETF・ETN
 1592,上場インデックスファンドＪＰＸ日経インデックス４００,etf,,1592.T,ETF・ETN
 1593,ＭＡＸＩＳ　ＪＰＸ日経インデックス４００上場投信,etf,,1593.T,ETF・ETN
@@ -636,7 +635,6 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 2497,ユナイテッド,stock,,2497.T,グロース（内国株式）
 2498,オリエンタルコンサルタンツホールディングス,stock,,2498.T,スタンダード（内国株式）
 2499,日本和装ホールディングス,stock,,2499.T,スタンダード（内国株式）
-249A,ヒューマンアジャスト,stock,,249A.T,PRO Market
 2501,サッポロビール,stock,,2501.T,プライム（内国株式）
 2502,アサヒグループホールディングス,stock,,2502.T,プライム（内国株式）
 2503,キリンホールディングス,stock,,2503.T,プライム（内国株式）
@@ -3218,6 +3216,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 7114,フーディソン,stock,,7114.T,グロース（内国株式）
 7115,アルファパーチェス,stock,,7115.T,スタンダード（内国株式）
 7119,ハルメクホールディングス,stock,,7119.T,グロース（内国株式）
+711A,UNITEC FOODS CO LTD,stock,,711A.T,yfinanceが列挙した東証銘柄
 7120,ＳＨＩＮＫＯ,stock,,7120.T,スタンダード（内国株式）
 7122,近畿車輛,stock,,7122.T,スタンダード（内国株式）
 7126,グローバルスタイル,stock,,7126.T,スタンダード（内国株式）
@@ -3232,6 +3231,7 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 7137,グラントマト,stock,,7137.T,PRO Market
 7138,ＴＯＲＩＣＯ,stock,,7138.T,グロース（内国株式）
 7139,東京高圧山崎,stock,,7139.T,PRO Market
+713A,MAC OFFICE INC,stock,,713A.T,yfinanceが列挙した東証銘柄
 7140,ペットゴー,stock,,7140.T,グロース（内国株式）
 7148,ＦＰＧ,stock,,7148.T,プライム（内国株式）
 714A,Nissay ETF Nikkei High Dividend Yield Stock 30,etf,,714A.T,yfinanceが列挙した東証銘柄
@@ -3242,7 +3242,6 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 7162,アストマックス,stock,,7162.T,スタンダード（内国株式）
 7164,全国保証,stock,,7164.T,プライム（内国株式）
 7167,めぶきフィナンシャルグループ,stock,,7167.T,プライム（内国株式）
-716A,LANDPIA INC,stock,,716A.T,yfinanceが列挙した東証銘柄
 7170,中央インターナショナルグループ,stock,,7170.T,PRO Market
 7172,ジャパンインベストメントアドバイザー,stock,,7172.T,プライム（内国株式）
 7173,東京きらぼしフィナンシャルグループ,stock,,7173.T,プライム（内国株式）
@@ -3529,7 +3528,6 @@ symbol,name,asset_type,association_code,yahoo_ticker,reason
 7735,ＳＣＲＥＥＮホールディングス,stock,,7735.T,プライム（内国株式）
 7740,タムロン,stock,,7740.T,プライム（内国株式）
 7741,ＨＯＹＡ,stock,,7741.T,プライム（内国株式）
-7743,シード,stock,,7743.T,スタンダード（内国株式）
 7744,ノーリツ鋼機,stock,,7744.T,プライム（内国株式）
 7745,Ａ＆Ｄホロンホールディングス,stock,,7745.T,プライム（内国株式）
 7746,岡本硝子,stock,,7746.T,スタンダード（内国株式）

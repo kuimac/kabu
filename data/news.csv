@@ -1,4 +1,5 @@
 published,source,title,link,category
+2026-12-28T12:00:00+09:00,JPXニュース,[東証]グロース市場のさらなる発展に向けた今後の対応について,https://www.jpx.co.jp/corporate/news/news-releases/1020/20261228-01.html,jpx-news
 2026-12-25T16:40:00+09:00,JPXマーケットニュース,[東証]監理銘柄（確認中）の指定：（株）不動テトラ,https://www.jpx.co.jp/news/1023/20261225-11.html,markets_news
 2026-12-25T16:00:00+09:00,JPXマーケットニュース,[東証]新規上場の承認（スタンダード市場）：（株）ダイオーズ,https://www.jpx.co.jp/listing/stocks/new/index.html,markets_news
 2026-12-25T16:00:00+09:00,JPXマーケットニュース,[東証]プライム市場からスタンダード市場への変更：（株）マーキュリアホールディングス,https://www.jpx.co.jp/listing/stocks/transfers/index.html,markets_news
@@ -20,7 +21,18 @@ published,source,title,link,category
 2026-12-21T13:00:00+09:00,JPXマーケットニュース,[東証]新規上場日の初値決定前の気配運用について：ユニテックフーズ（株）,https://www.jpx.co.jp/news/1031/20261221_01.html,markets_news
 2026-12-21T09:30:00+09:00,JPXニュース,[JPX]「令和９年度税制改正に関する証券関係三団体談話」について,https://www.jpx.co.jp/corporate/news/news-releases/0010/20261221-01.html,jpx-news
 2026-12-21T09:00:00+09:00,JPXニュース,[JPX総研]TOPIX銀行業レバレッジ指数・TOPIX銀行業インバース指数の算出開始について,https://www.jpx.co.jp/corporate/news/news-releases/0060/20261221-01.html,jpx-news
-2026-12-18T16:00:00+09:00,JPXマーケットニュース,[東証]グロース市場からスタンダード市場への変更：（株）ミクリード,https://www.jpx.co.jp/listing/stocks/transfers/index.html,markets_news
-2026-12-18T16:00:00+09:00,JPXマーケットニュース,"[OSE,TOCOM]2027年下半期におけるデリバティブの祝日取引実施日（確定）について",https://www.jpx.co.jp/news/2040/20261218-01.html,markets_news
-2026-12-18T16:00:00+09:00,JPXニュース,[JPX総研]J-Quants DataCubeの決済サービスにおける不正アクセスについて,https://www.jpx.co.jp/corporate/news/news-releases/0060/20261218-01.html,jpx-news
-2026-12-18T15:15:00+09:00,JPXマーケットニュース,[東証]上場廃止等の決定：アイテル（株）,https://www.jpx.co.jp/news/1021/20261218-18.html,markets_news
+,株探,話題株ピックアップ【昼刊】：オキサイド、ニチレイ、ヤーマン,https://kabutan.jp/news/marketnews/?b=n202612280436,kabutan
+,株探,注目銘柄ダイジェスト（前場）:rakumo、不動テトラ、ニチレイなど,https://kabutan.jp/news/marketnews/?b=n202612280463,kabutan
+,株探,株価指数先物【昼】　6万円を割り込む場面では押し目拾いのロングが入る,https://kabutan.jp/news/marketnews/?b=n202612280456,kabutan
+,株探,東京株式（前引け）＝続落、強弱観対立も下値模索の地合いに,https://kabutan.jp/news/marketnews/?b=n202612280440,kabutan
+,株探,日経平均は続落、半導体関連株や内需関連株の一角に売り／ランチタイムコメント,https://kabutan.jp/news/marketnews/?b=n202612280471,kabutan
+,株探,日経225先物：28日正午＝230円安、6万170円,https://kabutan.jp/news/marketnews/?b=n202612280466,kabutan
+,株探,前場に注目すべき3つのポイント～半導体株の底堅さを見極めつつ、2027年の成長テーマを探る～,https://kabutan.jp/news/marketnews/?b=n202612280060,kabutan
+,株探,伊藤智洋が読むマーケット・シナリオ【週間展望】 12月27日版,https://kabutan.jp/news/marketnews/?b=n202612270035,kabutan
+,株探,伊藤智洋が読む「日経平均株価・短期シナリオ」　(12月28日記）,https://kabutan.jp/news/marketnews/?b=n202612280028,kabutan
+,株探,今朝の注目ニュース！　★ニチレイ、アイリッジ、ヤーマンなどに注目！,https://kabutan.jp/news/marketnews/?b=n202612280024,kabutan
+,株探,五里霧中の27年相場で安心感抜群、「好業績＆累進配当」有望株に刮目 ＜株探トップ特集＞,https://kabutan.jp/news/marketnews/?b=n202612260102,kabutan
+,株探,上方修正“先回り”、26年12月期【業績上振れ】候補 42社選出 ＜成長株特集＞,https://kabutan.jp/news/marketnews/?b=n202612270050,kabutan
+,株探,【高配当利回り株】ベスト50 ＜割安株特集＞　(12月25日現在),https://kabutan.jp/news/marketnews/?b=n202612270024,kabutan
+,株探,【明日の好悪材料】を開示情報でチェック！ (12月25日発表分),https://kabutan.jp/news/marketnews/?b=n202612270034,kabutan
+,株探,10万円以下で買える、高ROE＆低PER〔第2弾〕32社 ＜割安株特集＞,https://kabutan.jp/news/marketnews/?b=n202612270039,kabutan
