@@ -189887,7 +189887,7 @@ date,symbol,price,currency,source
 2026-12-31,9996,2011.0000,JPY,yfinance
 2026-12-31,9997,1025.0000,JPY,yfinance
 2026-12-31,daiwa_india,10703.0000,USD,yahoo_scrape
-2026-12-31,gld,322.2300,USD,yfinance
+2026-12-31,gld,327.5200,USD,yfinance
 2026-12-31,ihi,2856.5000,JPY,yfinance
 2026-12-31,ishares_sp500,869.5000,JPY,yfinance
 2026-12-31,maxis_ndx,32380.0000,JPY,yfinance
@@ -189895,12 +189895,12 @@ date,symbol,price,currency,source
 2026-12-31,nifty,338.5000,JPY,yfinance
 2026-12-31,nikkei225,636.6000,JPY,yfinance
 2026-12-31,nissei_ai,74263.0000,USD,yahoo_scrape
-2026-12-31,nvda,136.6700,USD,yfinance
-2026-12-31,qqq,669.6300,USD,yfinance
+2026-12-31,nvda,135.5950,USD,yfinance
+2026-12-31,qqq,665.2100,USD,yfinance
 2026-12-31,reit,1909.0000,JPY,yfinance
 2026-12-31,slim_acwi,37329.0000,USD,yahoo_scrape
 2026-12-31,slim_dev,45053.0000,USD,yahoo_scrape
 2026-12-31,slim_sp500,44443.0000,USD,yahoo_scrape
-2026-12-31,spy,729.6100,USD,yfinance
-2026-12-31,voo,670.8600,USD,yfinance
-2026-12-31,vt,148.9800,USD,yfinance
+2026-12-31,spy,725.4626,USD,yfinance
+2026-12-31,voo,667.0600,USD,yfinance
+2026-12-31,vt,148.3723,USD,yfinance
